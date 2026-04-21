@@ -1,0 +1,23 @@
+## Ignore build artifacts
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userprefs
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Azure Functions local settings (contains secrets)
+local.settings.json
+
+## dotnet publish output
+publish/
+
+## Rider/Resharper
+.idea/
+*.DotSettings.user
